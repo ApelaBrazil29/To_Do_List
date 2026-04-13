@@ -24,7 +24,7 @@ A clean and minimal **To-Do List application** built using HTML, CSS, and JavaSc
 
 * HTML5
 * CSS3
-* JavaScript (Vanilla JS)
+* JavaScript
 
 ---
 
